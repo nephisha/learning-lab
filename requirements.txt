@@ -1,0 +1,9 @@
+streamlit
+chromadb
+sentence-transformers
+plotly
+numpy<2.0
+requests
+PyPDF2
+python-dotenv
+scikit-learn

@@ -1,0 +1,24 @@
+# Docker ignore file
+.git/
+.gitignore
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.pytest_cache/
+.coverage
+.env
+*.log
+.DS_Store
+Thumbs.db
+*.md
+!DOCKER_DEPLOYMENT.md
+*.tar.gz
+data/
+models/
+.kiro/
+enhanced_3d_viz.py
+app_old.py
